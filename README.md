@@ -1,105 +1,298 @@
-<h1 align="center">Hi , I'm Prabhat Gupta <img src="https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif" alt="Meaow" width="40" /></h1>
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?color=FF1414&lines=Software+Developer;Tech+Enthusiast;Innovative&center=true&width=500&height=50"></a>
+<a name="top"></a>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F4539,50:0E5484,100:00C2FF&height=220&section=header&text=Prabhat%20Gupta&fontSize=58&fontColor=ffffff&desc=AI%20Data%20Engineer&descSize=22&descAlignY=62&animation=fadeIn" width="100%" alt="Prabhat Gupta, AI Data Engineer" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00C2FF&center=true&vCenter=true&width=720&lines=%F0%9F%A4%96+AI+Data+Engineer;%E2%9D%84%EF%B8%8F+Snowflake+%7C+dbt+%7C+Databricks+%7C+AWS;%E2%9A%A1+Batch+and+real-time+pipelines;%F0%9F%9B%A1%EF%B8%8F+Data+quality+rules+from+plain+English" alt="Typing intro" />
+
+<p>
+  <a href="https://www.linkedin.com/in/prabhat-gupta-243a721b5"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://prabhat-gupta-data-engin-y8aqabo.gamma.site/"><img src="https://img.shields.io/badge/Portfolio-Visit-00C2FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:prabhat20gupta02@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Kakarot2002&style=for-the-badge&color=0E5484&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
-<h1 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Hand%20with%20Fingers%20Splayed.png" alt="Hand with Fingers Splayed" width="35" height="35" />Glad to see you here</h1>
- 
-<p align="center" ><img 
- src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="40%"/></p>
-
- 
-  
-<summary><h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Alien%20Monster.png" alt="Alien Monster" width="25" height="25" /> About Me </h2> </summary>
-<br/>
-<p align = "center">
-  I'm a 2023 Graduate from University of Delhi.<br/> Software Developer with strong foundation in Data Structures and Algorithms.
-  <br/> Technical skills include languages like Java and Python development languages like Dart, Kotlin, Bash Scripting, Node JS databases like Mongo DB, (Relational Database) MySQL, and UI tools like HTML5, CSS, Bootstrap Library, React JS. I am proficient in Dev tools like Visual Studio Code, Git, Android Studio, Jupyter Notebook, Postman. <br/>Also familiar with computer science core fundamentals of Object Oriented Programming (OOPs), Database Management System(DBMS) , Operating System(OS), Computer Networks.  <br/>I have built some individual as well as team projects in Mobile App Development and Machine Learning domain. Being a fast learner, I quickly pick up knowledge related to my project. I am always eager to take on new challenges and push my skills to the next level.
+<p>
+  <a href="#about">👨‍💻 About</a> •
+  <a href="#stack">🧰 Stack</a> •
+  <a href="#project">🚀 Featured project</a> •
+  <a href="#experience">💼 Experience</a> •
+  <a href="#certs">🏅 Certifications</a> •
+  <a href="#stats">📊 Stats</a>
 </p>
 
-<summary><h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Robot.png" alt="Robot" width="25" height="25" /> My Github Stats</h2> </summary>
-<br/>
+</div>
+
+---
+
+<a name="about"></a>
+
+## 👨‍💻 About me
+
+```python
+class AIDataEngineer:
+    name       = "Prabhat Gupta"
+    location   = "Hyderabad, India 🇮🇳"
+    role       = "Data Engineer @ ValueMomentum"
+    experience = "3+ years"
+
+    builds = [
+        "⚙️  Scalable ELT/ETL pipelines on Snowflake, dbt and AWS",
+        "🥉🥈🥇 Medallion architectures",
+        "⚡  Batch and real-time streaming ingestion",
+        "🤖  LLM agents that help analysts write data quality rules",
+    ]
+
+    def motto(self) -> str:
+        return "Good AI starts with data you can trust."
+```
+
+---
+
+<a name="stack"></a>
+
+## 🧰 Tech stack
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kakarot2002&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=kakarot2002&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
+
+**☁️ Cloud, languages and tools**
+
+<img src="https://skillicons.dev/icons?i=py,aws,azure,kafka,mysql,jenkins,git,github,postman,vscode&perline=10" alt="Python, AWS, Azure, Kafka, MySQL, Jenkins, Git, GitHub, Postman, VS Code" />
+
+**🏗️ Data platform**
+
+<img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" alt="Snowflake" />
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks" />
+<img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" alt="dbt" />
+<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark" />
+<img src="https://img.shields.io/badge/Delta%20Lake-00ADD4?style=for-the-badge" alt="Delta Lake" />
+<img src="https://img.shields.io/badge/Apache%20Iceberg-1E90FF?style=for-the-badge" alt="Apache Iceberg" />
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=black" alt="Power BI" />
+
+**🤖 AI and apps**
+
+<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+
 </div>
 
-###
+<details>
+<summary><b>🔍 Click to see the full skill map</b></summary>
+<br />
+
+| Area | Skills |
+| --- | --- |
+| 🗣️ Languages | SQL (MySQL, Snowflake SQL), Python, PySpark, Jinja |
+| 🟧 AWS | Glue, Lambda, S3, EC2, Step Functions, Athena |
+| 🔷 Azure | ADLS, Data Factory, Synapse Analytics, Azure Monitor |
+| 🧱 Databricks | Delta Lake, Unity Catalog |
+| 🏛️ Modelling | Star and Snowflake schemas, SCD Type 2, data warehousing |
+| 🔄 Pipelines | ETL/ELT, batch and streaming, incremental loading, Medallion |
+| 🛡️ Quality | Data quality rules, dbt tests, BigEye monitoring, data lineage |
+
+</details>
+
+---
+
+<a name="project"></a>
+
+## 🚀 Featured project: Insurance Data Platform + DQ AI Agent
+
+> 🗨️ **Describe a data quality rule in plain English. Get back a dry-run, tested dbt rule you can deploy.**
 
 <div align="center">
-  <img src="https://profile-counter.glitch.me/kakarot2002/count.svg?"  />
+
+<a href="https://github.com/Kakarot2002/insurance-dq"><img src="https://img.shields.io/badge/View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="View repository" /></a>
+<img src="https://img.shields.io/badge/Built%20on-free%20tiers-2EA44F?style=for-the-badge" alt="Built on free tiers" />
+
 </div>
 
+```mermaid
+flowchart LR
+    A["📄 Kaggle CSVs"] -->|batch| C
+    B["🎲 Event generator"] -->|JSON| V["📦 Volume"]
+    V -->|Auto Loader| C
+    C["🥉 Bronze"] --> D["🥈 Silver"]
+    D --> F["🥇 Gold"]
+    F -->|metadata| G["🤖 DQ Agent"]
+    G <--> H["✨ Gemini"]
+    G -->|approved rule| T["✅ dbt test"]
+```
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📥 Two ingestion patterns</h4>
+      Batch CSV loads and streaming JSON events picked up by Auto Loader.
+    </td>
+    <td width="50%" valign="top">
+      <h4>🏅 Medallion with dbt</h4>
+      Staging, intermediate and marts on Databricks Delta tables.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🛡️ Quality built in</h4>
+      dbt tests, custom macros, PII hashing and quarantine of bad events.
+    </td>
+    <td width="50%" valign="top">
+      <h4>🙋 Human in the loop</h4>
+      Nothing is added to the dbt project until someone clicks Deploy.
+    </td>
+  </tr>
+</table>
 
-<summary><h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Magnifying%20Glass%20Tilted%20Right.webp" alt="Magnifying Glass Tilted Right" width="25" height="25" /> Languages and Tools</h2></summary>
+<details>
+<summary><b>💬 Try asking the agent</b></summary>
+<br />
 
-<br>
+| You ask | The agent responds with |
+| --- | --- |
+| *Claim ID must be unique* | ✅ A rule you can deploy |
+| *Claim amounts must be less than 5000* | 🔢 A rule with a failing row count |
+| *Loss date cannot be before the policy start date* | 🔗 A rule comparing two columns |
+| *Claim amount should be reasonable* | ❓ A clarifying question |
+| *Agent address must be a real postal address* | 🐍 A note that it needs Python or an outside service |
+
+</details>
+
+<details>
+<summary><b>🗺️ Roadmap</b></summary>
+<br />
+
+- [x] Batch and streaming ingestion
+- [x] Medallion models and dbt tests
+- [x] DQ agent with dry run and deployment
+- [ ] Kafka in front of the streaming load
+- [ ] Informatica for batch ingestion
+- [ ] Scheduled runs and a data quality dashboard
+- [ ] CI with GitHub Actions running `dbt build`
+- [ ] Agent opens a pull request for each new rule
+
+</details>
+
+### 🧪 More projects
+
+<details>
+<summary><b>🛒 Real-Time E-Commerce Analytics Pipeline</b> · Kafka, PySpark, DuckDB, Streamlit</summary>
+<br />
+
+- 📨 Streams 4 event types (orders, clicks, cart, signups) from a Python producer
+- 🥇 Bronze → Silver → Gold with PySpark Structured Streaming, SCD Type 2 and a star schema
+- 📈 Revenue, top products, conversion funnel and customer segments on a Streamlit dashboard
+
+👉 [View repository](https://github.com/Kakarot2002/ecommerce-realtime-pipeline)
+
+</details>
+
+<details>
+<summary><b>😷 Face Mask Detection</b> · Machine Learning, CNN, SVM</summary>
+<br />
+
+Machine learning models that detect whether a face mask is present.
+
+👉 [View repository](https://github.com/Kakarot2002/FaceMaskDetectionPY)
+
+</details>
+
+---
+
+<a name="experience"></a>
+
+## 💼 Experience
+
+<details open>
+<summary><b>🏢 ValueMomentum</b> · Data Engineer · Jun 2026 – Present · Hyderabad</summary>
+<br />
+
+- 🔌 Built ingestion pipelines from Guidewire and legacy systems into Snowflake, transformed with dbt for insurance pricing
+- 🔭 Set up data quality and observability monitoring with BigEye
+- 🧬 Built lineage and dbt quality rules for **300+ critical data elements**
+
+</details>
+
+<details>
+<summary><b>🏢 Inferyx</b> · Data Engineer · Feb 2026 – Jun 2026 · Pune</summary>
+<br />
+
+- 🔗 ELT on AWS Glue, Iceberg, Athena and Spark across **5+ source systems**, cutting onboarding time by ~30%
+- 🥈 Incremental Medallion pipelines over **100GB+** datasets
+- 🌊 Batch and streaming ingestion from S3, APIs and Kafka
+
+</details>
+
+<details>
+<summary><b>🏢 Tech Mahindra</b> · Data Engineer · Mar 2024 – Feb 2026 · Pune</summary>
+<br />
+
+- 🖥️ Azure Data Factory ELT from mainframe, **50GB+ daily**
+- ⚡ Kafka + TCVISION sync handling **2.5M+ events a day** at 300ms latency
+- ⏱️ Incremental Snowflake loads cut refresh time by ~35%
+- 📟 **99.5%+ pipeline uptime** with Azure Monitor and Logic Apps
+
+</details>
+
+<details>
+<summary><b>🔬 DRDO</b> · Project Intern · Jun 2022 – Dec 2022 · New Delhi</summary>
+<br />
+
+- 🧠 Evaluated ML classifiers predicting mental workload from fNIRS recordings
+
+</details>
+
+<details>
+<summary><b>🎓 Education</b> · University of Delhi · 2019 – 2023</summary>
+<br />
+
+Bachelor of Technology in Information Technology · CGPA **8.95**
+
+</details>
+
+---
+
+<a name="certs"></a>
+
+## 🏅 Certifications
+
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="50" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="50" alt="flutter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="50" alt="dart logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="50" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" height="50" alt="android logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="50" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="50" alt="bash logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="50" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="50" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="50" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="50" alt="spring logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="50" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="50" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="50" alt="androidstudio logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="50" alt="pandas logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="50" alt="jupyter logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="50" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" height="50" alt="apache logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="50" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg" height="50" alt="windows8 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="50" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vim/vim-original.svg" height="50" alt="vim logo"  />
+
+<a href="https://www.credly.com/badges/06026035-a821-4165-8982-8ccc6de4cec9/public_url"><img src="https://img.shields.io/badge/AWS-Data%20Engineer%20Associate-FF9900?style=for-the-badge" alt="AWS Certified Data Engineer Associate" /></a>
+<a href="https://achieve.snowflake.com/1bfc72b4-8ff1-4490-8d68-2b3024a31a3b"><img src="https://img.shields.io/badge/SnowPro-Core-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" alt="SnowPro Core" /></a>
+<a href="https://credentials.databricks.com/35fe7a11-e807-456b-b874-4da7e38dd2f2"><img src="https://img.shields.io/badge/Databricks-Data%20Engineer%20Associate-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks Certified Data Engineer Associate" /></a>
+<br />
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/PrabhatGupta-7234/F2F843BB4F906783?sharingId=23B189DEED69F132"><img src="https://img.shields.io/badge/Microsoft-Azure%20Data%20Engineer%20Associate-0078D4?style=for-the-badge" alt="Azure Data Engineer Associate" /></a>
+<a href="https://learn.microsoft.com/api/credentials/share/en-us/PrabhatGupta-7234/E0F226A445C4B9E0?sharingId=23B189DEED69F132"><img src="https://img.shields.io/badge/Microsoft-Power%20BI%20Data%20Analyst-F2C811?style=for-the-badge" alt="Power BI Data Analyst Associate" /></a>
+
 </div>
 
-###
+---
 
- <summary><h2><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/People/Bust%20In%20Silhouette.webp" alt="Bust In Silhouette" width="25" height="25" /> To connect with me</h2></summary>
+<a name="stats"></a>
+
+## 📊 GitHub activity
 
 <div align="center">
-  <p>
-    <a href="https://www.linkedin.com/in/prabhat-gupta-243a721b5" ><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="80" height="50" alt="linkedin logo"  /><a href = "https://x.com/2002Prabhatgup?t=lIQmvL6tz3cka8BV99qNGA&s=08"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/twitter/default.svg" width="80" height="50" alt="twitter logo" /></a><a href="mailto:prabhatgup2002@gmail.com"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="80" height="50" alt="gmail logo"   /></a>
-  </p>
-  
+
+<img src="https://streak-stats.demolab.com?user=Kakarot2002&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Kakarot2002&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kakarot2002/Kakarot2002/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Kakarot2002/Kakarot2002/output/snake.svg" width="100%" alt="Snake eating my contributions" />
+</picture>
 
 </div>
 
-###
+---
+
+<div align="center">
+
+### 🤝 Let's build data that AI can trust
+
+<a href="#top">⬆️ Back to top</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,50:0E5484,100:0F4539&height=120&section=footer" width="100%" alt="" />
 
 </div>
-<hr/>
-<p align="center"><img src="https://raw.githubusercontent.com/aviraltandon21/aviraltandon21/master/footer.png"></p>
